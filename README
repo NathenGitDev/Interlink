@@ -1,50 +1,62 @@
-                                  _   _ ____  _
-                              ___| | | |  _ \| |
-                             / __| | | | |_) | |
-                            | (__| |_| |  _ <| |___
-                             \___|\___/|_| \_\_____|
+# Interlink
 
-README
+**Connect. Transfer. Integrate.**
 
-  Curl is a command line tool for transferring data specified with URL
-  syntax. Find out how to use curl by reading the curl.1 man page or the
-  MANUAL document. Find out how to install Curl by reading the INSTALL
-  document.
+Interlink is a URL-based data transfer project designed to move data between
+applications, services, and servers. It provides a command-line client for
+performing transfers and a reusable library that software can integrate
+directly.
 
-  libcurl is the library curl is using to do its job. It is readily
-  available to be used by your software. Read the libcurl.3 man page to
-  learn how.
+## Capabilities
 
-  You find answers to the most frequent questions we get in the FAQ.md
-  document.
+Interlink supports a broad range of transfer protocols, including:
 
-  Study the COPYING file for distribution terms.
+- **Web:** HTTP, HTTPS, WS, WSS
+- **File transfer:** FTP, FTPS, SCP, SFTP, TFTP
+- **Mail:** IMAP, IMAPS, POP3, POP3S, SMTP, SMTPS
+- **Directory services:** LDAP, LDAPS
+- **Other protocols:** DICT, FILE, GOPHER, GOPHERS, MQTT, MQTTS, RTSP, TELNET
 
-  Those documents and more can be found in the docs/ directory.
+The available protocols and features depend on how the project is configured
+and built.
 
-CONTACT
+## Getting started
 
-  If you have problems, questions, ideas or suggestions, please contact us
-  by posting to a suitable mailing list. See https://curl.se/mail/
+To obtain the source code:
 
-  All contributors to the project are listed in the THANKS document.
+```sh
+git clone https://github.com/NathenGitDev/Interlink.git
+cd Interlink
+```
 
-WEBSITE
+For build and installation instructions, see the `INSTALL` document and the
+documentation in the [docs directory](https://github.com/NathenGitDev/Interlink/tree/master/docs).
 
-  Visit the curl website for the latest news and downloads:
+## Using the library
 
-  https://curl.se/
+Interlink's transfer library can be integrated into applications that need
+programmatic access to network and URL-based data transfers. Refer to the
+library documentation in the `docs/` directory for API details and usage
+guidance.
 
-GIT
+## Project documentation
 
-  To download the latest source code off the GIT server, do this:
+Additional project information is available in the repository:
 
-  git clone https://github.com/curl/curl
+- [Installation instructions](INSTALL)
+- [Documentation](docs/)
+- [Release notes](RELEASE-NOTES)
+- [License and distribution terms](COPYING)
+- [Security policy](SECURITY.md)
 
-  (you get a directory named curl, filled with the source code)
+## Security
 
-SECURITY PROBLEMS
+If you believe you have found a security vulnerability in Interlink, please
+handle the report privately rather than posting sensitive details publicly.
+Review the [security policy](SECURITY.md) for the project's current reporting
+guidance.
 
-  Report suspected security problems privately and not in public.
+## Project
 
-  https://curl.se/dev/vuln-disclosure.html
+Interlink is maintained in the
+[NathenGitDev/Interlink repository](https://github.com/NathenGitDev/Interlink).
